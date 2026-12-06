@@ -168,3 +168,40 @@ Digital Footprint Investigation Report
 6. Conclusion & Recommendation — Kesimpulan dan rekomendasi.
 Output akhir pembelajaran
 Laporan OSINT sederhana yang bisa menjadi bagian dari portfolio cybersecurity.
+
+
+## Finding Atribut /  infromasi apa saja yang harus ada di sitiap informasi temuan
+
+| Atribut |	Contoh |
+| --- | --- |
+| Finding ID |	F-001 |
+| Tanggal ditemukan	| 6 Desember 2026 |
+| Tanggal peristiwa |	31 Oktober 1999 |
+| Temuan |	FIERA dilaporkan terbentuk |
+| Sumber & status	| URL artikel, terverifikasi silang / belum terverifikasi |
+
+Kemudian, untuk setiap hubungan, beri status:
+- Confirmed
+   Didukung bukti yang memadai.
+- Hypothesis
+   Dugaan yang masih harus diuji.
+- Disproven
+   Sudah terbukti tidak tepat.
+
+## Historical Investigation
+alat penyusun temuan informasi dan tersusun berdasarkan timeline yang nantinya menjadi cerita dalam satu rangkaian fakta
+
+| nama alat | link |
+| --- | --- |
+| Trace | https://www.traceosint.com/?utm_source=chatgpt.com or https://github.com/denoflore/trace?utm_source=chatgpt.com |
+| Maltego | https://www.maltego.com/graph/?utm_source=chatgpt.com&utm_campaign=get_demo_poi_lp |
+| Obsidian | https://obsidian.md/#utm_source=chatgpt.com |
+
+### Use Trace
+
+- Evidence — menyimpan setiap bukti dan URL sumber.
+- Entities — mencatat orang, band, tempat, media, lagu, dan organisasi.
+- Relationships — menghubungkan entitas berdasarkan bukti.
+- Timeline — menyusun peristiwa berdasarkan tanggal kejadian.
+- Investigation Graph — memperlihatkan keseluruhan cerita dan celah informasi.
+
